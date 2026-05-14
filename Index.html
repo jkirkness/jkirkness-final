@@ -1,16 +1,110 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Final Exam</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenTech Solutions | Pure Innovation</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>GreenTech Solutions</h1>
+    <header>
+        <nav>
+            <a href="#home" class="brand">GreenTech<span>.</span></a>
+            <ul class="links">
+                <li><a href="mission.html">Mission</a></li>
+                <li><a href="tech.html">Tech</a></li>
+                <li><a href="blog.html">Resources</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="https://jkirkness.github.io/jkirkness-web-project/" target="_blank" class="btn">Portfolio</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <p>The Final Exam</p>
+    <main>
+        <section id="home" class="hero">
+            <h1>Sustainable tech, <br>built for <span>growth.</span></h1>
+            <p>Helping SMB's looking to adopt sustainable practices.</p>
+        </section>
 
-    <a href="html/final.html">Check out my final exam.</a>
+ <section id="products" class="products">
+    <h2>Featured Tech</h2>
+    <div class="grid">
+        <div class="product-box">
+            <img src="./images/solar.jpg" alt="Solar Panels">
+            <h4>EcoHub Hardware</h4>
+            <p>Energy-efficient office power management.</p>
+            <p style="font-size: 0.85rem; color: var(--accent); font-weight: bold; margin-top: 10px;">
+                • IoT Enabled • 5-Minute Install • 99% Accuracy
+            </p>
+        </div>
+        <div class="product-box">
+            <img src="./images/software.jpg" alt="A laptop running software">
+            <h4>EcoPulse Software</h4>
+            <p>Real-time carbon tracking for teams.</p>
+            <p style="font-size: 0.85rem; color: var(--accent); font-weight: bold; margin-top: 10px;">
+                • AI Analytics • Live Dashboards • ESG Reporting
+            </p>
+        </div>
+    </div>
+</section>
 
 
+
+        <section id="about" class="content">
+    <h2>The Mission</h2>
+    <p>We provide the tools necessary for modern businesses to track, reduce, and eliminate their carbon footprint through smart hardware and AI.</p>
+    
+    <p>Our goal is to democratize green technology. We believe sustainability shouldn't be a luxury for giant corporations, but a standard tool for every SMB.</p>
+    
+    <ul style="margin-top: 15px; margin-bottom: 30px; list-style-type: '→ '; padding-left: 20px;">
+        <li><strong>Accuracy:</strong> Real-time tracking vs. monthly estimates.</li>
+        <li><strong>Impact:</strong> Every EcoHub installed saves an average of 2 tons of CO2 annually.</li>
+    </ul>
+
+    <h3>Company Milestones</h3>
+    <table>
+        <caption>Progress Roadmap</caption>
+        <thead>
+            <tr>
+                <th>Year</th>
+                <th>Milestone</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>2024</td>
+                <td>Startup Concept Launched</td>
+            </tr>
+            <tr>
+                <td>2025</td>
+                <td>Released CarbonTrack AI</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+       
+
+        <section id="contact" class="contact">
+            <h2>Let's Connect</h2>
+            <form id="contactForm">
+                <label for="name">Name</label>
+                <input type="text" id="name" required>
+                
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+                
+                <button type="button" onclick="handleForm()">Send Request</button>
+            </form>
+            <p id="feedback" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 GreenTech Solutions. Accessibility Pioneer.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>

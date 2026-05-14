@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | GreenTech Solutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="brand">GreenTech<span>.</span></a>
+            <ul class="links">
+                <li><a href="mission.html">Mission</a></li>
+                <li><a href="tech.html">Tech</a></li>
+                <li><a href="blog.html">Resources</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="https://jkirkness.github.io/jkirkness-web-project/" target="_blank" class="btn">Portfolio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-small">
+            <h1>Let's <span>Connect.</span></h1>
+            <p>Ready to modernize your business practices? Our team is here to help.</p>
+        </section>
+
+        <section class="contact-container">
+            <div class="grid">
+                <!-- Form Column -->
+                <div class="contact-form-area">
+                    <h2>Send a Message</h2>
+                    <form id="contactForm" onsubmit="return handleForm(event)">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="John Doe" required>
+                        
+                        <label for="email">Work Email</label>
+                        <input type="email" id="email" placeholder="john@company.com" required>
+                        
+                        <label for="subject">Inquiry Type</label>
+                        <select id="subject" style="padding: 10px; margin-bottom: 20px; border-radius: 4px; border: 1px solid #ccc;">
+                            <option value="sales">Sales & Demo</option>
+                            <option value="support">Technical Support</option>
+                            <option value="press">Press / Media</option>
+                        </select>
+
+                        <button type="submit">Send Request</button>
+                    </form>
+                    <p id="feedback" aria-live="polite" style="margin-top: 15px; font-weight: bold;"></p>
+                </div>
+
+                <div class="contact-info">
+                    <h2>Quick Info</h2>
+                    <div class="info-box">
+                        <h4>Office Hours</h4>
+                        <p>Monday – Friday<br>9:00 AM – 5:00 PM EST</p>
+                    </div>
+                    <div class="info-box">
+                        <h4>General Inquiries</h4>
+                        <p>hello@greentechsolutions.com</p>
+                    </div>
+                    
+                    <h2 style="margin-top: 40px;">FAQs</h2>
+                    <details>
+                        <summary>Is there a setup fee?</summary>
+                        <p>No, our EcoHub hardware is a one-time purchase with free basic software installation.</p>
+                    </details>
+                    <details>
+                        <summary>Do you ship internationally?</summary>
+                        <p>Currently, we serve North America and Europe, with plans to expand in 2027.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 GreenTech Solutions. Accessibility Pioneer.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

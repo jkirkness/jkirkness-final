@@ -1,0 +1,325 @@
+html {
+    scroll-behavior: smooth;
+}
+
+/* Accessibility & Theme Colors */
+:root {
+    --bg: #fdfdfb;      /* Light Paper White */
+    --text: #1a1a1a;    /* High Contrast Black */
+    --accent: #2d6a4f;  /* Deep Forest Green */
+    --soft-green: #e9f5db;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Nav */
+header {
+    padding: 20px 5%;
+    border-bottom: 1px solid #eee;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand { font-size: 1.5rem; font-weight: bold; text-decoration: none; color: var(--text); }
+.brand span { color: var(--accent); }
+
+.links { list-style: none; display: flex; gap: 20px; }
+.links a { text-decoration: none; color: var(--text); font-weight: 500; }
+
+/* Sections */
+section { padding: 80px 5%; max-width: 900px; margin: auto; }
+
+h1 { font-size: 3rem; line-height: 1.1; margin-bottom: 20px; }
+h1 span { color: var(--accent); font-style: italic; }
+
+/* Table Accessibility */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+/* Grid & Products */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+}
+
+.product-box img {
+    width: 100%;
+    height: 200px;    
+    object-fit: cover; 
+    border-radius: 4px;
+    filter: sepia(10%);
+}
+
+/* Form */
+form {
+    background: var(--soft-green);
+    padding: 30px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+label { font-weight: bold; margin-top: 10px; }
+
+input {
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    header {
+        padding: 15px 5%;
+    }
+
+    nav {
+        flex-direction: column; /* Stacks the Logo and the Links */
+        gap: 15px;
+    }
+
+    .links {
+        flex-direction: column; /* Stacks links vertically */
+        align-items: center;
+        gap: 10px;
+        padding: 0;
+        width: 100%;
+    }
+
+    .links li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .links a {
+        display: block;
+        padding: 10px;
+        background: var(--soft-green); /* Adds a subtle button-like feel */
+        border-radius: 4px;
+        font-size: 0.9rem;
+    }
+
+    .brand {
+        font-size: 1.2rem;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    .links .btn {
+        background: var(--accent);
+        color: white;
+        margin-top: 5px;
+    }
+}
+
+/* Small Hero for Sub-pages */
+.hero-small {
+    padding: 60px 5%;
+    background-color: var(--soft-green);
+    text-align: center;
+}
+
+/* Card layout for Tech/Mission pages */
+.card {
+    background: white;
+    padding: 25px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+    color: var(--accent);
+    margin-top: 0;
+}
+
+.card ul {
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+.card ul li {
+    margin-bottom: 10px;
+}
+
+/* Decorative separator */
+.separator {
+    border: 0;
+    height: 1px;
+    background: #eee;
+    margin: 40px 0;
+}
+
+/* Values Flexbox */
+.values-flex {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.value-item {
+    flex: 1;
+    border-left: 4px solid var(--accent);
+    padding-left: 20px;
+}
+
+.value-item h3 {
+    margin-top: 0;
+    font-size: 1.2rem;
+}
+
+/* Table styling polish */
+table caption {
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: left;
+    color: var(--accent);
+}
+
+@media (max-width: 600px) {
+    .values-flex {
+        flex-direction: column;
+    }
+}
+
+
+/* Filter Bar */
+.filter-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.filter-btn {
+    background: transparent;
+    border: 2px solid var(--accent);
+    color: var(--accent);
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.filter-btn.active, .filter-btn:hover {
+    background: var(--accent);
+    color: white;
+}
+
+/* Technical Specs List inside boxes */
+.tech-specs {
+    font-size: 0.85rem;
+    text-align: left;
+    margin-top: 10px;
+    padding-left: 20px;
+    color: #555;
+}
+
+/* Animation for filtering */
+.product-box {
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.product-box.hidden {
+    display: none;
+    opacity: 0;
+}
+
+/* Blog Specific Styles */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.blog-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+    border: 1px solid #eee;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+}
+
+.blog-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.blog-body {
+    padding: 20px;
+}
+
+.tag {
+    background: var(--soft-green);
+    color: var(--accent);
+    padding: 4px 10px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    border-radius: 50px;
+    text-transform: uppercase;
+}
+
+.blog-body h3 {
+    margin: 15px 0 10px;
+    font-size: 1.25rem;
+}
+
+.blog-body p {
+    font-size: 0.95rem;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.read-more {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}

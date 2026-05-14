@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Tech | GreenTech Solutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="brand">GreenTech<span>.</span></a>
+            <ul class="links">
+                <li><a href="mission.html">Mission</a></li>
+                <li><a href="tech.html" class="active">Tech</a></li>
+                <li><a href="blog.html">Resources</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="https://jkirkness.github.io/jkirkness-web-project/" target="_blank" class="btn">Portfolio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-small">
+            <h1>Innovation for a <span>Greener</span> Planet.</h1>
+            <p>Our dual-approach combines precision hardware with AI-driven insights.</p>
+        </section>
+
+        <section class="details">
+            <h2>The EcoSystem</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>01. EcoHub Hardware</h3>
+                    <p>A plug-and-play IoT device that monitors energy surges and automates power-downs for non-essential office equipment.</p>
+                    <ul>
+                        <li>99.9% energy monitoring accuracy</li>
+                        <li>Automated carbon-offset suggestions</li>
+                        <li>Wi-Fi & Bluetooth 5.0 enabled</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>02. EcoPulse Software</h3>
+                    <p>A cloud-based dashboard that aggregates data from your EcoHubs to provide a real-time ESG (Environmental, Social, and Governance) score.</p>
+                    <ul>
+                        <li>AI-driven predictive analytics</li>
+                        <li>One-click reporting for stakeholders</li>
+                        <li>Customizable employee engagement goals</li>
+                    </ul>
+                </div>
+            </div>
+
+            <section class="products">
+    <h2>Our Technology Stack</h2>
+    
+    <!-- Filter Buttons -->
+    <div class="filter-container">
+        <button class="filter-btn active" onclick="filterTech('all')">All Tech</button>
+        <button class="filter-btn" onclick="filterTech('hardware')">Hardware</button>
+        <button class="filter-btn" onclick="filterTech('software')">Software</button>
+    </div>
+
+    <div class="grid" id="techGrid">
+        <!-- Hardware Item -->
+        <div class="product-box" data-category="hardware">
+            <img src="./images/tech1.jpg" alt="Smart Sensor">
+            <h4>EcoHub Hardware</h4>
+            <p>Smart IoT sensors for real-time energy management.</p>
+            <ul class="tech-specs">
+                <li>WiFi/Bluetooth Connectivity</li>
+                <li>5-Minute Installation</li>
+            </ul>
+        </div>
+
+        <!-- Software Item -->
+        <div class="product-box" data-category="software">
+            <img src="./images/tech2.jpg" alt="Data Dashboard">
+            <h4>EcoPulse Software</h4>
+            <p>AI-driven analytics dashboard for carbon tracking.</p>
+            <ul class="tech-specs">
+                <li>Predictive ESG Modeling</li>
+                <li>Automated Stakeholder Reports</li>
+            </ul>
+        </div>
+
+        <!-- Additional Item Example -->
+        <div class="product-box" data-category="hardware">
+            <img src="./images/tech3.jpg" alt="Solar Panels">
+            <h4>Grid-Link Pro</h4>
+            <p>Advanced industrial power surge protectors.</p>
+            <ul class="tech-specs">
+                <li>Heavy Industrial Grade</li>
+                <li>Emergency Auto-Cutoff</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+            <h3 style="margin-top: 50px;">Technical Comparison</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Standard Setup</th>
+                        <th>GreenTech EcoPulse</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Tracking Interval</td>
+                        <td>Monthly Billing</td>
+                        <td>Real-Time (Per Second)</td>
+                    </tr>
+                    <tr>
+                        <td>Automation</td>
+                        <td>Manual</td>
+                        <td>AI-Automated</td>
+                    </tr>
+                    <tr>
+                        <td>ROI Estimate</td>
+                        <td>24+ Months</td>
+                        <td>6-8 Months</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 GreenTech Solutions. Accessibility Pioneer.</p>
+    </footer>
+
+</body>
+</html>
